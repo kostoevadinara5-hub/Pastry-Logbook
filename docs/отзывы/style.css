@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #EDF1F5;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #2E3A46;
+    min-height: 100vh;
+}
+
+.page-header {
+    background: #6D7F94;
+    color: #fff;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.page-header h1 {
+    font-size: 1.5rem;
+    margin-left: auto;
+}
+
+.back-link {
+    color: #E6ECF2;
+    text-decoration: none;
+    padding: 6px 10px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 6px;
+}
+
+.top-nav {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.top-nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.top-nav a.active {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.section {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.reviews {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.review {
+    background: #fff;
+    border-radius: 12px;
+    padding: 18px 20px;
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.review-name {
+    font-weight: 600;
+}
+
+.review-date {
+    color: #8A9AAA;
+}
+
+.review-text {
+    color: #4A5A6A;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.review-stars {
+    color: #E0A100;
+    letter-spacing: 2px;
+}
+
+.review-form-wrap {
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.review-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.review-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.95rem;
+    color: #4A5A6A;
+}
+
+.review-form input,
+.review-form select,
+.review-form textarea {
+    padding: 10px 12px;
+    border: 1px solid #C9D4E0;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: #F7F9FC;
+    color: #2E3A46;
+}
+
+.review-form button {
+    align-self: flex-start;
+    padding: 10px 20px;
+    background: #C94F5E;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .page-header h1 {
+        margin-left: 0;
+    }
+}

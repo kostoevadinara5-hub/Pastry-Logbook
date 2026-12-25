@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #EDF1F5;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #2E3A46;
+    min-height: 100vh;
+}
+
+.page-header {
+    background: #6D7F94;
+    color: #fff;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.page-header h1 {
+    font-size: 1.5rem;
+    margin-left: auto;
+}
+
+.back-link {
+    color: #E6ECF2;
+    text-decoration: none;
+    padding: 6px 10px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 6px;
+}
+
+.top-nav {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.top-nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.top-nav a.active {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-wrap {
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 36px;
+}
+
+.form-wrap h3 {
+    margin-bottom: 16px;
+    font-size: 1.15rem;
+}
+
+.note-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.note-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.95rem;
+    color: #4A5A6A;
+}
+
+.note-form input[type="text"],
+.note-form textarea {
+    padding: 10px 12px;
+    border: 1px solid #C9D4E0;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: #F7F9FC;
+    color: #2E3A46;
+}
+
+.note-form input[type="file"] {
+    font-size: 0.92rem;
+}
+
+.note-form button {
+    align-self: flex-start;
+    padding: 10px 20px;
+    background: #C94F5E;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.notes {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.note {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.note h3 {
+    font-size: 1.2rem;
+}
+
+.note p {
+    color: #4A5A6A;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .page-header h1 {
+        margin-left: 0;
+    }
+}

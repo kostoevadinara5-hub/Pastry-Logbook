@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Записи — Pastry Chef's Diary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="page-header">
+    <a href="../index.html" class="back-link">← На главную</a>
+
+    <nav class="top-nav">
+        <a href="../index.html">Все</a>
+        <a href="../рецепты/index.html">Рецепты</a>
+        <a href="index.html" class="active">Записи</a>
+        <a href="../тест/index.html">Тест</a>
+        <a href="../отзывы/index.html">Отзывы</a>
+    </nav>
+
+    <h1>Записи</h1>
+</header>
+
+<main class="section">
+    <h2>Мои рецепты</h2>
+
+    <section class="form-wrap">
+        <h3>Новая запись</h3>
+
+        <form class="note-form">
+            <label>
+                Название десерта
+                <input type="text" placeholder="Например: Торт «Нежность»">
+            </label>
+
+            <label>
+                Время приготовления
+                <input type="text" placeholder="Например: 1 час 30 минут">
+            </label>
+
+            <label>
+                Ингредиенты и количество
+                <textarea rows="3" placeholder="Например: мука — 200 г, сахар — 150 г"></textarea>
+            </label>
+
+            <label>
+                Действия
+                <textarea rows="4" placeholder="Например: смешать сухие ингредиенты..."></textarea>
+            </label>
+
+            <label>
+                Картинка (по желанию)
+                <input type="file" accept="image/*">
+            </label>
+
+            <button type="submit">Сохранить</button>
+        </form>
+    </section>
+
+    <div class="notes">
+        <article class="note">
+            <h3>Шоколадный торт «Трюфель»</h3>
+            <p><strong>Время:</strong> 1 час 30 минут</p>
+            <p><strong>Ингредиенты:</strong> 3 яйца, 150 г сахара, 120 г муки, 40 г какао, 200 г шоколада, 200 мл сливок.</p>
+            <p><strong>Действия:</strong> выпекать коржи 25–30 минут при 180 °C, прослоить ганашем, охладить 2 часа.</p>
+        </article>
+
+        <article class="note">
+            <h3>Чизкейк с ягодной глазурью</h3>
+            <p><strong>Время:</strong> 1 час</p>
+            <p><strong>Ингредиенты:</strong> 200 г печенья, 80 г масла, 400 г творожного сыра, 150 г сахара, 2 яйца, ягодное пюре.</p>
+            <p><strong>Действия:</strong> выпекать 40 минут при 160 °C, охладить, залить ягодным желе.</p>
+        </article>
+    </div>
+</main>
+
+</body>
+</html>
